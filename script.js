@@ -236,7 +236,7 @@ async function beginPayment() {
 
   try {
     const response = await fetch(
-      'https://juioottt.kl4476327.workers.dev/',
+      'https://juioottt.kl4476327.workers.dev',
       {
         method: 'POST',
         headers: {
