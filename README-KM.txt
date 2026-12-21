@@ -1,35 +1,33 @@
 𝐉𝐔𝐋𝐈𝐀𝐍𝐎 TUP UP — WEBSITE SOURCE
 ================================
 
-This package contains the supplied website files with the visible store branding
-renamed to 𝐉𝐔𝐋𝐈𝐀𝐍𝐎 TUP UP. Existing layout, package prices, QR/payment UI,
-image URLs, Roblox lookup URL, and Telegram order/status URLs were preserved.
+នេះជា source code គេហទំព័រ JULIANO TUP UP ដែលបានកែ endpoint
+ឱ្យភ្ជាប់ទៅ Cloudflare Worker ថ្មីរបស់គម្រោងនេះ។
+
+WORKER
+- Base URL: https://juioottt.kl4476327.workers.dev
+- Roblox lookup: POST /lookup
+- Create order: POST /order
+- Order status: GET /status?id=...
+
+ចំណាំ៖ Worker ត្រូវមាន route ទាំងនេះ និងបានកំណត់ Telegram,
+BuySellRobux និង KV រួចរាល់នៅ Cloudflare។
 
 FILES
 - index.html       Main page
 - roblox.html      Roblox top-up page
 - payment.html     Payment page
 - style.css        Existing styles
-- script.js        Existing frontend behavior
+- script.js        Frontend behavior (Worker endpoints updated)
 - server.js        Existing Node/Express server
 - package.json     Render/npm configuration
+- assets/icons/    Website icon and payment image assets
 
 RUN
-- Install dependencies with: npm install
-- Start with: npm start
+- Install dependencies: npm install
+- Start: npm start
 - Render Start Command: npm start
 
-IMPORTANT BACKEND NOTE
-The original URLs are intentionally unchanged at this branding stage:
-- Roblox lookup: https://jn-roblox-lookup.azhary01966.workers.dev/lookup
-- Telegram order: https://jn-telegram-api.azhary01966.workers.dev/order-3
-- Telegram status: https://jn-telegram-api.azhary01966.workers.dev/status?id=...
-These still point to the previous shared services. The new dedicated Telegram bot
-and Worker for this separate project have NOT been configured yet. We can replace
-these endpoints after the new bot/Worker is created and deployed.
-
-ASSETS NOTE
-The supplied source references local files under assets/icons/ (bank icons, QR,
-Telegram icon, and fallback avatar). Those binary image files were not included
-in the files supplied for this edit, so copy the original assets/icons folder into
-this project before deployment. External Cloudinary image URLs remain unchanged.
+ការកែនេះផ្លាស់ប្ដូរតែ URL របស់ API ក្នុង script.js និងឯកសារ README។
+មិនបានប្ដូរ layout, CSS, package prices, QR image URL,
+Cloudinary image URLs ឬមុខងារផ្សេងៗទេ។

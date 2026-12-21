@@ -3,7 +3,8 @@
 
 // Cloudflare Worker proxy configured for this store. The Worker must be deployed
 // and accept POST /lookup with JSON { username: "RobloxUsername" }.
-const ROBLOX_API_PROXY = 'https://jn-roblox-lookup.azhary01966.workers.dev/lookup';
+const WORKER_API_BASE = 'https://juioottt.kl4476327.workers.dev';
+const ROBLOX_API_PROXY = `${WORKER_API_BASE}/lookup`;
 
 let verifiedRobloxUser = null;
 let selectedRobuxPackage = null;
@@ -165,7 +166,7 @@ function checkOrderStatus(orderId) {
 
     try {
       const response = await fetch(
-        'https://jn-telegram-api.azhary01966.workers.dev/status?id=' +
+        `${WORKER_API_BASE}/status?id=` +
         encodeURIComponent(orderId),
         { cache: 'no-store' }
       );
@@ -236,7 +237,7 @@ async function beginPayment() {
 
   try {
     const response = await fetch(
-      'https://juioottt.kl4476327.workers.dev',
+      `${WORKER_API_BASE}/order`,
       {
         method: 'POST',
         headers: {
