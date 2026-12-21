@@ -227,7 +227,7 @@ async function beginPayment() {
 
   if (qrImage) {
     qrImage.src =
-      'https://res.cloudinary.com/fdvap2mv/image/upload/f_auto,q_auto/3031';
+      'https://res.cloudinary.com/fdvap2mv/image/upload/f_auto,q_auto/3664';
 
     qrImage.onerror = () => {
       alert('មិនអាចទាញរូប KHQR បានទេ។');
@@ -281,9 +281,9 @@ function initBanner() {
   }
 
   const bannerImages = [
-    'https://res.cloudinary.com/fdvap2mv/image/upload/f_auto,q_auto/3001',
-    'https://res.cloudinary.com/fdvap2mv/image/upload/f_auto,q_auto/3000',
-    'https://res.cloudinary.com/fdvap2mv/image/upload/f_auto,q_auto/3002'
+    'https://res.cloudinary.com/fdvap2mv/image/upload/f_auto,q_auto/3661',
+    'https://res.cloudinary.com/fdvap2mv/image/upload/f_auto,q_auto/3663',
+    'https://res.cloudinary.com/fdvap2mv/image/upload/f_auto,q_auto/3662'
   ];
 
   const dots = Array.from(document.querySelectorAll('.dot'));
